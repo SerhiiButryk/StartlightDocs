@@ -98,6 +98,9 @@ $ ps -ef | grep java
 
 # View a process using a custom output format
 $ ps -L -o pid,tid,state,time,%cpu,%mem,start_time 10427
+
+# Memory check
+$ ps -axo pid,rss,comm,%mem | sort -k2 -nr | head
 ```
 
 ## openssl
